@@ -1,0 +1,23 @@
+# Local tools (REA) and IDE/agent workspace config
+tools/
+.agents/
+
+# Build outputs and generated Wails artifacts
+build/bin/
+build/windows/
+frontend/node_modules/
+frontend/dist/
+frontend/wailsjs/
+
+# Local databases, media, and logs
+*.db
+*.db-wal
+*.db-shm
+*.log
+media/
+docs/analysis-raw/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
